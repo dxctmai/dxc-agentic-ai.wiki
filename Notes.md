@@ -43,3 +43,32 @@ git fetch upstream
 git merge upstream/main -X ours --no-edit
 START_DAY 3
 
+
+-------------------------
+python -m pip install -r requirements.txt
+
+-------------Lab02_embeddings.py----------------------
+
+def embed(client, text, dimensions=512):
+    """Return the embedding of `text` as a list of floats."""
+    # TODO-1: Call Titan Text Embeddings v2 through Bedrock.
+    #   body = json.dumps({"inputText": text, "dimensions": dimensions, "normalize": True})
+    #   response = client.invoke_model(modelId=EMBED_MODEL, body=body)
+    #   result = json.loads(response["body"].read())
+    #   return result["embedding"]
+    body = json.dumps({"inputText": text, "dimensions": dimensions, "normalize": True})
+    response = client.invoke_model(modelId=EMBED_MODEL, body=body)
+    return json.loads(response["body"].read())["embedding"]
+
+
+def cosine(a, b):
+    """Cosine similarity between two vectors: 1 = same meaning, ~0 = unrelated."""
+    # TODO-2: dot(a, b) / (norm(a) * norm(b))   -> use np.dot and np.linalg.norm
+    #   Return a plain Python float.
+    a, b = np.asarray(a, dtype=float), np.asarray(b, dtype=float)
+    return float(np.dot(a, b) / (np.linalg.norm(a) * np.linalg.norm(b)))
+
+
+
+
+
