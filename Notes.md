@@ -69,6 +69,15 @@ def cosine(a, b):
     return float(np.dot(a, b) / (np.linalg.norm(a) * np.linalg.norm(b)))
 
 
+def top_k(query_vec, items, k=3):
+    """items = [{"id": ..., "vector": [...]}, ...]
+    Return the k most similar items as [{"id": ..., "score": ...}], highest score first."""
+    # TODO-3: score every item with cosine(query_vec, item["vector"]),
+    #   sort by score (highest first) and return the first k as {"id", "score"} dicts.
+    scored = [{"id": it["id"], "score": cosine(query_vec, it["vector"])} for it in items]
+    return sorted(scored, key=lambda h: h["score"], reverse=True)[:k]
+
+
 
 
 
