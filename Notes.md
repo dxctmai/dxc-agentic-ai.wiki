@@ -30,3 +30,16 @@ The main NFRs (Non-Functional Requirements) in this case are:
 - Quality / accuracy: summaries must have <2% factual errors.    
 - Operability / maintainability: small team—3 developers + 1 SRE, no dedicated GPU/MLOps engineer.    
 - Governance: human adjuster must approve before anything reaches the customer.
+
+=======================
+HOW TO START THE DAY 3:-
+
+Run below command one by one :-
+
+cd /d C:\AskIT\dxc-agentic-ai
+git add -A
+git commit -m "save my work"
+git fetch upstream
+git merge upstream/main -X ours --no-edit
+START_DAY 3
+
