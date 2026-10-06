@@ -6,7 +6,7 @@ cd /d C:\askIT\dxc-agentic-ai
 git remote -v
 git add -A
 git commit -m "save"
-git pull upstream main --no-reba***** ours --no-edit
+git pull upstream main --no-rebase -X ours --no-edit
 git push origin main
 
 ANY ERROR - DO THE BELOW:-
