@@ -1,3 +1,5 @@
+RAG question -My VPN still shows error 809 after the basic checks. What should I do next?
+
 ------------------DAY 4 - 6 OCT 2026---------------------------------------------------------
 
 HOW TO QUICKLY START DAY 4 :-
